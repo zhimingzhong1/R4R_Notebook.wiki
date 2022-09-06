@@ -8,8 +8,15 @@ There is actually no standard answer to this question. However, some of us have 
 
 As for open science, I think its key is to increase accessibility and promote the dissemination of our research. The connotation of open science is reflected in every process of research. For instance, we need to ensure that the data collected are eligible for the utilization in our research, and our readers can easily access this paper. The software and codes we use to process this data should also be provided to the readers so they can reproduce the results. The results and conclusions should clearly presented to our readers. An open-access publication is also a viable option to accelerate the dissemination of our research.
 
-The concept of open data science is thus a combination of data science and open science. That is, the research in data science field where multiple methods in open science are adopted to improve the openness of the research.
+The concept of open data science is thus a combination of data science and open science. That is, the research in the data science field where multiple methods in open science are adopted to improve the openness of the research.
 
 ## Important skills in data science
 
-Most of us think computer programming skills are of the utmost importance. For instance, we must have a working knowledge of at least one popular programming language, like Python, R, and Julia, all of which are the ones which are most widely employed by the researchers in data science field.
+Most of us think computer programming skills are of the utmost importance. For instance, we must have a working knowledge of at least one popular programming language, like Python, R, and Julia, all of which are the ones that are most widely employed by researchers in the data science field. For me, I think a mathematical foundation is also very important like we must have a solid background in calculus, linear algebra, and probability & statistics theories.
+
+## Some preliminaries on how to use Github
+
+In the last Thursday's lecture, we have learned how to use some basic functions of Github, which is one of the most popular platforms for us to share the data and codes of our research. From this lecture, I have learned how to create and share my notebook for this program via the Wiki function in Github. To this end, what we need to do are shown as follows. First, we need to create a Github account if we do not have one before. Then we log into this account and enter the homepage. Then we need to create a new repository. We can also create readme file at the same time, which is used for the description of this repository. The Wiki bar will appear in this repository. Markdown mode is available for the edit of this Wiki page.
+
+## Successes and challenges in my last week's learning
+
