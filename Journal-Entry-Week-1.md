@@ -20,3 +20,11 @@ In the last Thursday's lecture, we have learned how to use some basic functions 
 
 ## Successes and challenges in my last week's learning
 
+I have not met any challenges until now since we are still in the introduction parts, and I have successfully created a new repository and Wiki page for my notebook. More updates on these will be followed after we learn more advanced techniques in the related fields.
+
+## How do I apply the knowledge that I learned
+
+I think the Wiki function in Github is useful for me and my lab member to disseminate our research. Previously, we only use regular academic journals to publish the papers regarding the finding of our research. Now I find that we can use this Wiki function to create a tutorial to introduce the methodologies to other researchers in the same areas in a more convenient, prompt, and intuitive way. In addition to sharing the data set used in the numerical experiments of our papers, we may also put some other relatively less non-trivial parts of our papers into a pdf file, upload them to Github, and attach the links in the papers, which is potentially useful, especially in the cases when the journals have a page limit.
+
+
+
