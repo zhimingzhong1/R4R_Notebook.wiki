@@ -1,1 +1,6 @@
-## 1
+In the second week, we mainly focus on discussing an important topic in open data science named "FAIR", which is the abbreviation of "findable", "accessible", "interoperable", and "reusable". In the last Tuesday's meeting, we learned some basic concepts in FAIR. In the last Thursday's meeting, Dr. Lydia Jennings was invited to have a presentation to share her experience on how to apply FAIR principles in her research.
+
+# Summary of what I have learned
+
+In summary, what I have learned this week is how to make my research more reproducible and how to let my research become open science via the application of FAIR principles. FAIR is an emerging concept which is first raised in 2014, and it has been widely acknowledged in the recent several years. FAIR is penetrated in every procedure of open data science research. The F principle ensures that the data used in your research are properly interpreted by some other metadata. The A principle ensures that your data is open to the public by storing them in an open repository that is free to download to other people and machines. The I principle guarantees that the metadata can be referenced and linked. The R principle allows others to reuse your data in their research within the permissible range of a predefined license you set for this data set.
+ 
